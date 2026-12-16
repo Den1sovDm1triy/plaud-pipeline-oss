@@ -22,7 +22,7 @@ echo.
 echo === Installing pip packages ===
 echo (anthropic, reportlab, markdown, python-dotenv, faster-whisper, imageio-ffmpeg)
 python -m pip install --upgrade pip
-python -m pip install anthropic reportlab markdown python-dotenv faster-whisper imageio-ffmpeg
+python -m pip install anthropic reportlab markdown python-dotenv faster-whisper "av<19" imageio-ffmpeg
 
 if errorlevel 1 (
   echo [!] pip install failed. See errors above.
